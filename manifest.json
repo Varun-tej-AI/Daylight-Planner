@@ -1,0 +1,11 @@
+{
+  "name": "Daylight Planner",
+  "short_name": "Daylight",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7f7f1",
+  "theme_color": "#6a4dbb",
+  "description": "A simple daily planner for classes and tasks.",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
+
